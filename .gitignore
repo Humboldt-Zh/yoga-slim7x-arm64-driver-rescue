@@ -1,0 +1,9 @@
+# Exclude large binary release archives from Git history (uploaded via GitHub Releases instead)
+release/
+*.zip
+*.cab
+*.wim
+*.log
+*.csv.bak
+Thumbs.db
+.DS_Store
